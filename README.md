@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Asd1agd/anti-gravity/releases/download/v1.0.0/TempleDash.apk">
+  <a href="https://github.com/Asd1agd/anti-gravity/raw/main/releases/TempleDash.apk">
     <strong>⬇️ Download TempleDash.apk (v1.0.0 · 1.5 MB)</strong>
   </a>
 </p>
@@ -18,9 +18,9 @@
 
 ## Direct APK Download
 
-- **Latest release APK:** [**Download `TempleDash.apk` (1.5 MB)**](https://github.com/Asd1agd/anti-gravity/releases/download/v1.0.0/TempleDash.apk)
+- **Latest release APK:** [**Download `TempleDash.apk` (1.5 MB)**](https://github.com/Asd1agd/anti-gravity/raw/main/releases/TempleDash.apk)
 - **All releases:** [github.com/Asd1agd/anti-gravity/releases](https://github.com/Asd1agd/anti-gravity/releases)
-- **Always-latest link:** `https://github.com/Asd1agd/anti-gravity/releases/latest/download/TempleDash.apk`
+- **Direct raw link:** `https://raw.githubusercontent.com/Asd1agd/anti-gravity/main/releases/TempleDash.apk`
 
 ### APK Info
 | Field | Value |
@@ -33,7 +33,7 @@
 | SHA-256 | `3069030d7ebe0b536542278d79f7af3daa183c5514af92b061449aa9f3b28866` |
 
 ### How to Install on Android
-1. Tap [**Download `TempleDash.apk`**](https://github.com/Asd1agd/anti-gravity/releases/download/v1.0.0/TempleDash.apk) on your Android phone.
+1. Tap [**Download `TempleDash.apk`**](https://github.com/Asd1agd/anti-gravity/raw/main/releases/TempleDash.apk) on your Android phone.
 2. Open the downloaded `.apk` file from your notifications or Files app.
 3. If prompted, allow **Install unknown apps** for your browser/Files app.
 4. Tap **Install**, then launch **Temple Dash**!
